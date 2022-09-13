@@ -36,4 +36,9 @@
 
 ![image](https://user-images.githubusercontent.com/112856590/189991585-332d0b9b-726e-468a-a1a8-ff216ff006f1.png)
 
+## 4.Bouwen
+
+## 5.Integreren
+
+## 6.Testen
 
