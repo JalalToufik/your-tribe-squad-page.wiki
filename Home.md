@@ -33,6 +33,7 @@
 ![image](https://user-images.githubusercontent.com/112856590/189990584-1155523a-f93c-4192-be5e-f102c9a76b4d.png)
 
 * Final Digitale design
+![squad schets](https://user-images.githubusercontent.com/112856019/191452799-a4eddcce-df27-4862-958b-39a495ef0520.jpg)
 
 ![image](https://user-images.githubusercontent.com/112856590/189991585-332d0b9b-726e-468a-a1a8-ff216ff006f1.png)
 
