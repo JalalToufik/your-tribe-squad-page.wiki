@@ -20,6 +20,7 @@ Het doel van dit project is om alle visitekaartjes van de studenten uit klas 1C 
 
 ![image](https://user-images.githubusercontent.com/112856590/189987060-9e755608-27b0-4935-95c3-50d3b2b1b2ab.png)
 
+Hierdoor Jalal kwam op het idee om een soort Netflix achtige website te maken die horizontaal scrollt op desktop en dit vonden wij allemaal een gaaf idee.
 * Taken verdeeld onderling en besproken wat de verwachtingen zijn. 
 
 ## 3. Design
@@ -45,17 +46,23 @@ Het doel van dit project is om alle visitekaartjes van de studenten uit klas 1C 
 
 ## 4.Bouwen
 
+* De HTML/CSS basis die Jalal heeft gebouwd. De buttons zijn toegevoegd door Maika en Fatih.
+
 ![image](https://user-images.githubusercontent.com/112856590/191760484-54a307b2-4006-476e-9308-688f16eb565d.png)
+
+<BR>
+
+* Zenit heeft zich voornamelijk beziggehouden met de grafische ontwerpen zoals de Wanted posters.
 
 <img width="1680" alt="Schermafbeelding 2022-09-22 om 15 34 56" src="https://user-images.githubusercontent.com/112856590/191761844-fa54adcd-aae1-43f8-8b47-4f56eb2ea0cc.png">
 <BR><BR><BR>
 
-* Op onderstaande afbeelding is de definitieve versie op de browser.
+* Op onderstaande afbeelding is de definitieve versie te zien op de browser.
 
 ![image](https://user-images.githubusercontent.com/112856292/191801641-ae65f34e-87d1-48cf-a8b0-e800412d771b.png)
 
 <BR><BR>
-* Dan hebben we ook een responsive design gemaakt met een breakpoint (width: 600px) die werkt op zowel de browser als op mobiel. In dit voorbeeld is de iPhone SE gebruikt met een dimensie van 375 x 667. Daarbij is er een verticale scroll toegevoegd in plaats van de horizontale.
+* Uiteindelijk heeft Maika een responsive design gemaakt met een breakpoint (width: 600px) die werkt op zowel desktop als op mobiel. In dit voorbeeld is de iPhone SE gebruikt met een dimensie van 375 x 667. Daarbij is er een verticale scroll toegevoegd in plaats van de horizontale.
 
 ![image](https://user-images.githubusercontent.com/112856292/191802135-c8368f49-3c52-4695-8f66-ed0dcb61a3fb.png)
 
@@ -67,5 +74,5 @@ We hebben alle aanpassingen van de website geïntegreerd naar Github. Met behulp
 
 ## 6.Testen
 
-In de testfase van ons project hebben wij telkens bij elke verandering gecontroleerd of het werkte zoals verwacht. Wij hebben dit gedaan met behulp van een live preview en mede door feedback van teamgenoten. Hierdoor kwamen wij er al snel achter dat onze website niet responsive was, dus dat is daarna opgelost. Hij werkt nu op zowel een smartphone van 4,7 en 6,1 inch.
+In de testfase van ons project hebben wij telkens bij elke verandering gecontroleerd of het werkte zoals verwacht. Wij hebben dit gedaan met behulp van een live preview en mede door feedback van teamgenoten. Hierdoor kwamen wij er al snel achter dat onze website niet responsive was, dus dat is daarna opgelost. Hij werkt nu op zowel een smartphone van 4,7 en 6,1 inch. Zoals te zien bij de HTML breakdownschets hadden we besloten om gebruik te maken van divs om de afbeeldingen weer te geven, maar na de les HTML semantiek had Jalal dit weer aangepast om gebruik te maken van unordered lists.
 
