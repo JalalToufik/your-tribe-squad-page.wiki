@@ -21,7 +21,6 @@
 ![image](https://user-images.githubusercontent.com/112856590/189992459-1a5210be-c0ce-4dbb-ad00-c3276f0c2d88.png)
 
 
-
 * Onze breakdown sketch met HTML-elementen
 
 ![image](https://user-images.githubusercontent.com/112856590/189990329-86506beb-cec6-4834-8ab0-04a22fb6155d.png)
@@ -32,7 +31,7 @@
 
 ![image](https://user-images.githubusercontent.com/112856590/189990584-1155523a-f93c-4192-be5e-f102c9a76b4d.png)
 
-* Final Digitale design
+* Definitieve digitale design
 
 ![image](https://user-images.githubusercontent.com/112856590/189991585-332d0b9b-726e-468a-a1a8-ff216ff006f1.png)
 
@@ -41,9 +40,16 @@
 ![image](https://user-images.githubusercontent.com/112856590/191760484-54a307b2-4006-476e-9308-688f16eb565d.png)
 
 <img width="1680" alt="Schermafbeelding 2022-09-22 om 15 34 56" src="https://user-images.githubusercontent.com/112856590/191761844-fa54adcd-aae1-43f8-8b47-4f56eb2ea0cc.png">
+<BR><BR><BR>
 
+* Op onderstaande afbeelding is de definitieve versie op de browser.
 
+![image](https://user-images.githubusercontent.com/112856292/191801641-ae65f34e-87d1-48cf-a8b0-e800412d771b.png)
 
+<BR><BR>
+* Dan hebben we ook een responsive design gemaakt met een breakpoint (width: 600px) die werkt op zowel de browser als op mobiel. In dit voorbeeld is de iPhone SE gebruikt met een dimensie van 375 x 667. Daarbij is er een verticale scroll toegevoegd in plaats van de horizontale.
+
+![image](https://user-images.githubusercontent.com/112856292/191802135-c8368f49-3c52-4695-8f66-ed0dcb61a3fb.png)
 
 ## 5.Integreren
 
