@@ -38,6 +38,12 @@
 
 ## 4.Bouwen
 
+![image](https://user-images.githubusercontent.com/112856590/191760484-54a307b2-4006-476e-9308-688f16eb565d.png)
+
+<img width="1680" alt="Schermafbeelding 2022-09-22 om 15 34 56" src="https://user-images.githubusercontent.com/112856590/191761844-fa54adcd-aae1-43f8-8b47-4f56eb2ea0cc.png">
+
+
+
 
 ## 5.Integreren
 
