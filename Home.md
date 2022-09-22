@@ -60,6 +60,12 @@ Het doel van dit project is om alle visitekaartjes van de studenten uit klas 1C 
 ![image](https://user-images.githubusercontent.com/112856292/191802135-c8368f49-3c52-4695-8f66-ed0dcb61a3fb.png)
 
 ## 5.Integreren
+We hebben alle aanpassingen van de website geïntegreerd naar Github. Met behulp van commits hebben we die gepushed naar de main branch om alle veranderingen door te voeren. Nadat de code klaar was, hebben we de link van de site getest met Github pages en die werkte zoals behoren.
+
+* Dit is de live-url:
+
 
 ## 6.Testen
+
+In de testfase van ons project hebben wij telkens bij elke verandering gecontroleerd of het werkte zoals verwacht. Wij hebben dit gedaan met behulp van een live preview en mede door feedback van teamgenoten. Hierdoor kwamen wij er al snel achter dat onze website niet responsive was, dus dat is daarna opgelost. Hij werkt nu op zowel een smartphone van 4,7 en 6,1 inch.
 
