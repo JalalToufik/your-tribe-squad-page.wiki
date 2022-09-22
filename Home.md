@@ -6,7 +6,7 @@ Wij zijn team Straw Hats en bestaan uit 4 FDND studenten:
 
 Het doel van dit project is om alle visitekaartjes van de studenten uit klas 1C te tonen van de AD Frontend Design & Development. Wij hebben alle studenten per team gecategoriseerd.
 
-# The Software Development Cycle
+# The Development Life Cycle
 
 ***
 
