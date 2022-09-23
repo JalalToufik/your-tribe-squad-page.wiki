@@ -69,10 +69,12 @@ Hierdoor Jalal kwam op het idee om een soort Netflix achtige website te maken di
 ## 5.Integreren
 We hebben alle aanpassingen van de website geïntegreerd naar Github. Met behulp van commits hebben we die gepushed naar de main branch om alle veranderingen door te voeren. Nadat de code klaar was, hebben we de link van de site getest met Github pages en die werkte zoals behoren.
 
-* Dit is de live-url:
+* Dit is de live-url: [jtoufik.github.io/your-tribe-squad-page/](https://jtoufik.github.io/your-tribe-squad-page/)
 
 
 ## 6.Testen
 
 In de testfase van ons project hebben wij telkens bij elke verandering gecontroleerd of het werkte zoals verwacht. Wij hebben dit gedaan met behulp van een live preview en mede door feedback van teamgenoten. Hierdoor kwamen wij er al snel achter dat onze website niet responsive was, dus dat is daarna opgelost. Hij werkt nu op zowel een smartphone van 4,7 en 6,1 inch. Zoals te zien bij de HTML breakdownschets hadden we besloten om gebruik te maken van divs om de afbeeldingen weer te geven, maar na de les HTML semantiek had Jalal dit weer aangepast om gebruik te maken van unordered lists.
+
+Daarbij hebben we ook onze code via html validator getest of er nog foutmeldingen te zien waren en vervolgens ook weer verbeterd.
 
